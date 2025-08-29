@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" contents="IE=edge">
+        <meta name="viewport" content="width=device-width"> 
+        <title>Buike's Pastry</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="container">
+        <h1>Buike's Pastry</h1>
+        <div class="navbar">
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">MENU</a></li>
+                <li><a href="#">GALLERY</a></li>
+                <li><a href="#">TEAM</a></li>
+                <li><a href="#">CONTACT</a></li>
+                <li><a class="reservation" href="#">RESERVATION</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="content">
+        <h3>Welcome to Buike's Pastry</h3>
+        <h1>Rich Wealthy and Natural Food</h1>
+        <p>Buike's Pastry is a restaurant in Nigeria, we have some amazing recipes and the most talented chefs in the country</p>
+    </div>
+    <div class="search">
+        <input type="text" placeholder="Search Food">
+    </div>
+</body>
+</html>
+<style>
+/*
+  This CSS starts with styles for mobile devices and then
+  uses a media query to add specific styles for larger screens.
+*/
+
+/* Mobile-First Styles (Apply to all screen sizes) */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: rgba(0, 0, 0, 0.7) url(https://foodie.sysco.com/wp-content/uploads/2023/03/MicrosoftTeams-image-193-scaled.jpg) center center fixed;
+    background-size: cover;
+    background-blend-mode: darken;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column; /* Stack items vertically on mobile */
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.container h1 {
+    color: orangered; /* Brand color */
+    font-size: 32px;
+    margin-left: 0;
+    text-align: center;
+    cursor: pointer;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column; /* Stack links vertically */
+    align-items: center;
+}
+
+.navbar ul li {
+    display: inline-block;
+    padding: 10px;
+    text-transform: uppercase;
+    background-color: transparent;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #F5EFE6; /* New text color for links */
+    padding: 4px;
+}
+
+.navbar ul li a:hover {
+    box-shadow: none;
+    background-color: #A4673A; /* New hover color */
+    transition: 0.5s;
+}
+
+.navbar .reservation {
+    padding: 8px;
+    background-color: orangered; /* Brand color for button */
+    transition: 0.5s;
+}
+
+.navbar .reservation:hover {
+    background-color: #C28B5C; /* New hover color for button */
+    transition: 0.5s;
+}
+
+/* Adjusting content and search bar for better mobile view */
+.content, .search {
+    position: static; /* Remove fixed positioning for a natural flow */
+    margin: 20px auto; /* Center content with margin */
+    text-align: center;
+}
+
+.content h3 {
+    font-family: sans-serif;
+    font-size: 20px;
+    margin-left: 0;
+    color: orangered; /* Brand color for subheading */
+}
+
+.content h1 {
+    font-size: 32px;
+    color: #F5EFE6; /* New text color for main heading */
+}
+
+.content p {
+    text-align: center;
+    margin-top: 17px;
+    color: #F5EFE6; /* New text color for paragraphs */
+}
+
+.search {
+    position: static;
+    margin: 20px auto;
+}
+
+.search input {
+    outline: none;
+    border: none;
+    padding: 12px 40px;
+    width: 80%;
+    max-width: 400px;
+}
+
+/*
+  Responsive Desktop Styles
+  This media query overrides the mobile styles for wider screens.
+*/
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row; /* Return to horizontal layout */
+        justify-content: space-between;
+    }
+
+    .container h1 {
+        font-size: 48px;
+        margin-left: 10px;
+        text-align: left;
+    }
+
+    .navbar ul {
+        flex-direction: row;
+    }
+
+    .navbar ul li {
+        padding: 18px;
+    }
+
+    .content {
+        position: absolute;
+        top: 40%;
+        left: 30%;
+        margin: 0;
+        text-align: left;
+    }
+
+    .content h1 {
+        font-size: 50px;
+    }
+
+    .content p {
+        text-align: center;
+    }
+
+    .search {
+        position: absolute;
+        margin-top: 26%;
+        margin-left: 42%;
+    }
+
+    .search input {
+        width: 100%;
+    }
+}
+</style>
